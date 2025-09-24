@@ -79,7 +79,7 @@ if __name__ == "__main__":
 
     box = draw_box(box_half_width, box_half_length) 
     print_bounding_box(box) 
-    TRIALS = 5
+    TRIALS = 5_000_000
 
     mean_escape_time = sum([escape_box(box) for _ in range(TRIALS)])/TRIALS 
     print(f"mean escape time: {mean_escape_time:.3f}")
